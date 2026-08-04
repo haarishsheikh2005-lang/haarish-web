@@ -1,0 +1,5 @@
+service\Client_service.class
+database\Database.class
+dao\Client_dao.class
+model\Client_model.class
+controler\Client_controler.class
